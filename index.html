@@ -8,9 +8,7 @@
   <meta name="apple-mobile-web-app-title" content="RP Cierre">
   <meta name="theme-color" content="#0B1F3A">
   <link rel="manifest" href="./manifest.json">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./fonts/fonts.css">
   <link rel="stylesheet" href="./styles.css">
   <title>Royal Prestige · Cierre</title>
 </head>
@@ -69,9 +67,28 @@
     </article>
   </div>
 
+  <div class="sheet" id="giftSheet" hidden>
+    <div class="sheet-backdrop" data-close-gift></div>
+    <article class="quote" role="dialog" aria-labelledby="giftTitle">
+      <button class="sheet-close" type="button" data-close-gift aria-label="Cerrar">×</button>
+      <div class="quote-head">
+        <h2 id="giftTitle">Agregar obsequio</h2>
+        <p>No suma al precio ni a las cuotas</p>
+      </div>
+      <label class="search">
+        <span class="sr-only">Buscar obsequio</span>
+        <input id="giftSearch" type="search" placeholder="Buscar código o producto" autocomplete="off">
+      </label>
+      <div id="giftResults"></div>
+    </article>
+  </div>
+
+  <div id="exportRoot" class="export-root" aria-hidden="true"></div>
   <div class="toast" id="toast" hidden></div>
 
   <script src="./catalog.js"></script>
+  <script src="./vendor/html2canvas.min.js"></script>
+  <script src="./vendor/jspdf.umd.min.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>

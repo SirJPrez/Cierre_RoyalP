@@ -121,6 +121,50 @@ body.has-cart .view { padding-bottom: calc(var(--dock) + 56px); }
   border-color: var(--gold);
   box-shadow: 0 0 0 1px var(--gold), var(--shadow);
 }
+.sys-card.gifted, .product.gifted {
+  border-color: #d7c48a;
+}
+.card-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+.gift-btn {
+  border: 1px solid var(--gold);
+  background: #fff8e8;
+  color: var(--navy);
+  border-radius: 999px;
+  padding: 7px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.gift-btn.active { background: var(--gold); }
+.struck {
+  text-decoration: line-through;
+  color: var(--muted);
+  font-weight: 600;
+}
+.gift-tag {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--navy);
+  background: var(--gold);
+  border-radius: 999px;
+  padding: 2px 7px;
+}
+.remove-gift {
+  border: 0;
+  background: transparent;
+  color: var(--danger);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 0;
+}
 .sys-card { flex-direction: column; }
 .sys-top, .product-main { display: flex; justify-content: space-between; gap: 10px; }
 .kicker {
@@ -324,6 +368,33 @@ body.has-cart .view { padding-bottom: calc(var(--dock) + 56px); }
 .quote-head p { margin: 4px 0 0; color: var(--muted); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
 .quote-item { display: flex; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px solid #f0eadc; }
 .quote-item small { display: block; color: var(--muted); }
+.quote-gifts {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border: 1px solid var(--gold);
+  border-radius: 14px;
+  background: #fff8e8;
+}
+.quote-gifts h3 {
+  margin: 0 0 6px;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+.quote-gift-value { margin: 8px 0 0; font-size: 12px; color: var(--navy-3); font-weight: 700; }
+.export-root {
+  position: fixed;
+  left: -12000px;
+  top: 0;
+  width: 794px;
+  background: #fffdf8;
+  color: #172033;
+  padding: 36px 40px 40px;
+  font-family: Outfit, "Segoe UI", sans-serif;
+}
+.export-root .quote-head h2 { font-size: 36px; }
+.share-choice { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
 .quote-pay {
   margin-top: 12px;
   background: var(--navy);

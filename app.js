@@ -17,6 +17,8 @@ const state = {
   search: "",
   category: "Todas",
   cart: {},
+  gifts: {},
+  giftQuery: "",
   term: 27,
   discount: 0,
   anticipoManual: null,
@@ -37,11 +39,31 @@ function parseMoney(value) {
   return Number.isFinite(n) ? n : 0;
 }
 
-function cartItems() {
-  return Object.entries(state.cart)
+function escapeHtml(value) {
+  return String(value || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function itemsFrom(map) {
+  return Object.entries(map || {})
     .filter(([, qty]) => qty > 0)
     .map(([id, qty]) => ({ ...BY_ID[id], qty }))
     .filter((item) => item.id);
+}
+
+function cartItems() {
+  return itemsFrom(state.cart);
+}
+
+function giftItems() {
+  return itemsFrom(state.gifts);
+}
+
+function giftValue() {
+  return giftItems().reduce((sum, item) => sum + item.price * item.qty, 0);
 }
 
 function listTotal() {
@@ -57,6 +79,7 @@ function marginInfo(total) {
 
 function calc() {
   const items = cartItems();
+  const gifts = giftItems();
   const subtotal = listTotal();
   const margin = marginInfo(subtotal);
   const discount = Math.max(0, Math.min(state.discount, margin.maxDesc));
@@ -69,6 +92,8 @@ function calc() {
   const cuota = Math.round(saldo * (RATES[state.term] || 0));
   return {
     items,
+    gifts,
+    giftValue: gifts.reduce((sum, item) => sum + item.price * item.qty, 0),
     subtotal,
     discount,
     total,
@@ -88,6 +113,7 @@ function calc() {
 function save() {
   localStorage.setItem(STORE_KEY, JSON.stringify({
     cart: state.cart,
+    gifts: state.gifts,
     term: state.term,
     discount: state.discount,
     anticipoManual: state.anticipoManual,
@@ -99,6 +125,7 @@ function load() {
   try {
     const data = JSON.parse(localStorage.getItem(STORE_KEY) || "{}");
     if (data.cart && typeof data.cart === "object") state.cart = data.cart;
+    if (data.gifts && typeof data.gifts === "object") state.gifts = data.gifts;
     if (data.term) state.term = data.term;
     if (typeof data.discount === "number") state.discount = data.discount;
     if (data.anticipoManual != null) state.anticipoManual = data.anticipoManual;
@@ -127,6 +154,19 @@ function add(id) {
   setQty(id, (state.cart[id] || 0) + 1);
 }
 
+function setGiftQty(id, qty) {
+  if (qty <= 0) delete state.gifts[id];
+  else state.gifts[id] = qty;
+  save();
+  render();
+  if (!document.getElementById("giftSheet").hidden) renderGiftPicker();
+}
+
+function addGift(id) {
+  setGiftQty(id, (state.gifts[id] || 0) + 1);
+  toast("Obsequio agregado");
+}
+
 function stepper(id) {
   const qty = state.cart[id] || 0;
   if (!qty) {
@@ -139,9 +179,19 @@ function stepper(id) {
   </div>`;
 }
 
+function giftButton(id) {
+  const qty = state.gifts[id] || 0;
+  return `<button class="gift-btn ${qty ? "active" : ""}" type="button" data-gift="${id}">${qty ? `Obsequio ×${qty}` : "Obsequio"}</button>`;
+}
+
+function cardActions(id) {
+  return `<div class="card-actions">${stepper(id)}${giftButton(id)}</div>`;
+}
+
 function productCard(p) {
   const selected = (state.cart[p.id] || 0) > 0;
-  return `<article class="product ${selected ? "selected" : ""}">
+  const gifted = (state.gifts[p.id] || 0) > 0;
+  return `<article class="product ${selected ? "selected" : ""} ${gifted ? "gifted" : ""}">
     <div style="flex:1">
       <div class="sys-top">
         <span class="code">${p.code}</span>
@@ -150,14 +200,15 @@ function productCard(p) {
       <p class="name">${p.name}</p>
       ${p.note ? `<p class="note">${p.note}</p>` : ""}
     </div>
-    ${stepper(p.id)}
+    ${cardActions(p.id)}
   </article>`;
 }
 
 function systemCard(p) {
   const selected = (state.cart[p.id] || 0) > 0;
+  const gifted = (state.gifts[p.id] || 0) > 0;
   const star = p.note === "SET ESTRELLA" ? "★ " : "";
-  return `<article class="sys-card ${selected ? "selected" : ""}">
+  return `<article class="sys-card ${selected ? "selected" : ""} ${gifted ? "gifted" : ""}">
     <div class="sys-top">
       <span class="kicker">${star}${p.kind === "combo" ? "Combo 2 piezas" : "Sistema de cocina"}</span>
       <span class="code">${p.kind === "combo" ? "Combo" : p.code}</span>
@@ -166,7 +217,7 @@ function systemCard(p) {
     ${p.note ? `<p class="note">${p.note}</p>` : ""}
     <div class="meta-row">
       <span class="price">${money(p.price)}</span>
-      ${stepper(p.id)}
+      ${cardActions(p.id)}
     </div>
   </article>`;
 }
@@ -234,11 +285,35 @@ function termButtons() {
   `;
 }
 
+function giftsPanel(c) {
+  return `
+    <div class="panel">
+      <h3>Obsequios</h3>
+      <p class="muted">Los obsequios salen en la cotización y no cambian el precio, el anticipo ni las cuotas.</p>
+      ${c.gifts.length ? c.gifts.map((item) => `
+        <div class="line gift-line">
+          <div>
+            <strong>${item.qty} × ${item.name}</strong>
+            <div class="muted">${item.kind === "combo" ? "Combo" : item.code}</div>
+            <span class="gift-tag">OBSEQUIO</span>
+          </div>
+          <div style="text-align:right">
+            <div class="struck">${money(item.price * item.qty)}</div>
+            <button class="remove-gift" type="button" data-ungift="${item.id}">Quitar</button>
+          </div>
+        </div>`).join("") : `<div class="empty" style="padding:12px 0;">Todavía no hay obsequios.</div>`}
+      ${c.gifts.length ? `<p class="ok">Valor de obsequios: ${money(c.giftValue)}</p>` : ""}
+      <button class="btn btn-gold" type="button" data-open-gift style="width:100%;margin-top:10px;">Agregar obsequio</button>
+    </div>
+  `;
+}
+
 function closingHTML() {
   const c = calc();
   if (!c.items.length) {
     return `<div class="hero"><h2>Cierre</h2><p>Agrega un sistema, un combo o productos del catálogo. El anticipo mínimo es el 5% y las cuotas usan los factores de 2 a 27 meses.</p></div>
-      <div class="empty">Todavía no hay productos en este cierre.</div>`;
+      <div class="empty">Todavía no hay productos en este cierre.</div>
+      ${giftsPanel(c)}`;
   }
   const belowMin = c.anticipo < c.minAnticipo;
   return `
@@ -257,6 +332,7 @@ function closingHTML() {
           <strong>${money(item.price * item.qty)}</strong>
         </div>`).join("")}
     </div>
+    ${giftsPanel(c)}
     <div class="panel">
       <h3>Valores</h3>
       <div class="line"><span>Precio de lista</span><strong>${money(c.subtotal)}</strong></div>
@@ -273,7 +349,7 @@ function closingHTML() {
       <h3>Plan de pago</h3>
       <div class="field">
         <label for="clientName">Cliente (opcional)</label>
-        <input id="clientName" value="${state.client.replace(/"/g, "&quot;")}" placeholder="Nombre del cliente">
+        <input id="clientName" value="${escapeHtml(state.client)}" placeholder="Nombre del cliente">
       </div>
       <div class="field">
         <label for="anticipoInput">Anticipo</label>
@@ -293,7 +369,8 @@ function closingHTML() {
       <div class="actions">
         <button class="btn btn-navy" type="button" data-quote>Ver cotización</button>
         <button class="btn btn-ghost" type="button" data-copy>Copiar texto</button>
-        <button class="btn btn-ghost" type="button" data-share>Compartir</button>
+        <button class="btn btn-ghost" type="button" data-share-pdf>Compartir PDF</button>
+        <button class="btn btn-ghost" type="button" data-share-image>Compartir imagen</button>
         <button class="btn btn-danger" type="button" data-clear>Limpiar cierre</button>
       </div>
     </div>
@@ -372,12 +449,71 @@ function render() {
   document.getElementById("presBtn").setAttribute("aria-pressed", String(state.presentation));
 }
 
+function giftQuoteHTML(c) {
+  if (!c.gifts.length) return "";
+  return `
+    <div class="quote-gifts">
+      <h3>Obsequios</h3>
+      ${c.gifts.map((item) => `
+        <div class="quote-item">
+          <div>${item.qty} × ${item.name}<small>${item.kind === "combo" ? "Combo" : item.code}</small><span class="gift-tag">OBSEQUIO</span></div>
+          <div style="text-align:right">
+            <div class="struck">${money(item.price * item.qty)}</div>
+            <strong>Gratis</strong>
+          </div>
+        </div>`).join("")}
+      <p class="quote-gift-value">Valor de obsequios: ${money(c.giftValue)}</p>
+    </div>
+  `;
+}
+
+function quoteContentHTML(c, withActions) {
+  return `
+    <div class="quote-head">
+      <h2 id="quoteTitle">Royal Prestige</h2>
+      <p>Cotización de cierre</p>
+      ${state.client ? `<p>${escapeHtml(state.client)}</p>` : ""}
+    </div>
+    ${c.items.map((item) => `
+      <div class="quote-item">
+        <div>${item.qty} × ${item.name}<small>${item.kind === "combo" ? "Combo" : item.code}</small></div>
+        <strong>${money(item.price * item.qty)}</strong>
+      </div>`).join("")}
+    ${giftQuoteHTML(c)}
+    <div class="quote-item"><span>Precio de lista</span><strong>${money(c.subtotal)}</strong></div>
+    ${c.discount ? `<div class="quote-item"><span>Descuento aplicado</span><strong>−${money(c.discount)}</strong></div>` : ""}
+    <div class="quote-item"><span>Total</span><strong>${money(c.total)}</strong></div>
+    <div class="quote-pay">
+      <div class="summary-grid">
+        <div class="stat"><span>Anticipo</span><strong>${money(c.anticipo)}</strong></div>
+        <div class="stat"><span>Saldo</span><strong>${money(c.saldo)}</strong></div>
+        <div class="stat gold"><span>${state.term} meses</span><strong>${money(c.cuota)}</strong></div>
+      </div>
+    </div>
+    <div class="quote-item"><span>Cuota 12 meses</span><strong>${money(c.q12)}</strong></div>
+    <div class="quote-item"><span>Cuota 18 meses</span><strong>${money(c.q18)}</strong></div>
+    <div class="quote-item"><span>Cuota 27 meses</span><strong>${money(c.q27)}</strong></div>
+    <p class="muted" style="text-align:center;margin-top:14px;">Anticipo mínimo 5% · Cuotas fijas · Lista julio 2026</p>
+    ${withActions ? `
+    <div class="share-choice">
+      <button class="btn btn-navy" type="button" data-share-pdf>Compartir PDF</button>
+      <button class="btn btn-gold" type="button" data-share-image>Compartir imagen</button>
+      <button class="btn btn-ghost" type="button" data-copy>Copiar texto</button>
+      <button class="btn btn-ghost" type="button" data-share>Compartir texto</button>
+    </div>` : ""}
+  `;
+}
+
 function summaryText() {
   const c = calc();
   const lines = [
     "Royal Prestige",
     state.client ? `Cliente: ${state.client}` : "",
     ...c.items.map((i) => `${i.qty} × ${i.code} ${i.name} ${money(i.price * i.qty)}`),
+    c.gifts.length ? "" : "",
+    c.gifts.length ? "Obsequios" : "",
+    ...c.gifts.map((i) => `${i.qty} × ${i.code} ${i.name} OBSEQUIO · valor ${money(i.price * i.qty)}`),
+    c.gifts.length ? `Valor de obsequios: ${money(c.giftValue)}` : "",
     "",
     `Precio de lista: ${money(c.subtotal)}`,
     c.discount ? `Descuento: ${money(c.discount)}` : "",
@@ -401,6 +537,7 @@ function saveHistory() {
     total: c.total,
     snapshot: {
       cart: { ...state.cart },
+      gifts: { ...state.gifts },
       term: state.term,
       discount: state.discount,
       anticipoManual: state.anticipoManual,
@@ -414,41 +551,56 @@ function showQuote() {
   const c = calc();
   if (!c.items.length) return;
   saveHistory();
-  document.getElementById("quoteBody").innerHTML = `
-    <div class="quote-head">
-      <h2 id="quoteTitle">Royal Prestige</h2>
-      <p>Cotización de cierre</p>
-      ${state.client ? `<p>${state.client}</p>` : ""}
-    </div>
-    ${c.items.map((item) => `
-      <div class="quote-item">
-        <div>${item.qty} × ${item.name}<small>${item.code}</small></div>
-        <strong>${money(item.price * item.qty)}</strong>
-      </div>`).join("")}
-    <div class="quote-item"><span>Precio de lista</span><strong>${money(c.subtotal)}</strong></div>
-    ${c.discount ? `<div class="quote-item"><span>Descuento aplicado</span><strong>−${money(c.discount)}</strong></div>` : ""}
-    <div class="quote-item"><span>Total</span><strong>${money(c.total)}</strong></div>
-    <div class="quote-pay">
-      <div class="summary-grid">
-        <div class="stat"><span>Anticipo</span><strong>${money(c.anticipo)}</strong></div>
-        <div class="stat"><span>Saldo</span><strong>${money(c.saldo)}</strong></div>
-        <div class="stat gold"><span>${state.term} meses</span><strong>${money(c.cuota)}</strong></div>
-      </div>
-    </div>
-    <div class="quote-item"><span>Cuota 12 meses</span><strong>${money(c.q12)}</strong></div>
-    <div class="quote-item"><span>Cuota 18 meses</span><strong>${money(c.q18)}</strong></div>
-    <div class="quote-item"><span>Cuota 27 meses</span><strong>${money(c.q27)}</strong></div>
-    <p class="muted" style="text-align:center;margin-top:14px;">Anticipo mínimo 5% · Cuotas fijas · Lista julio 2026</p>
-    <div class="actions">
-      <button class="btn btn-navy" type="button" data-share>Compartir</button>
-      <button class="btn btn-ghost" type="button" data-copy>Copiar texto</button>
-    </div>
-  `;
+  document.getElementById("quoteBody").innerHTML = quoteContentHTML(c, true);
   document.getElementById("quoteSheet").hidden = false;
 }
 
 function closeQuote() {
   document.getElementById("quoteSheet").hidden = true;
+}
+
+function renderGiftPicker() {
+  const q = state.giftQuery.trim().toLowerCase();
+  const results = CATALOG.filter((p) => {
+    if (!q) return p.kind !== "producto" || ["CO4780", "SP5059", "PR0025", "CO4804"].includes(p.code);
+    return `${p.code} ${p.name} ${p.cat} ${p.note}`.toLowerCase().includes(q);
+  }).slice(0, 30);
+  const box = document.getElementById("giftResults");
+  if (!results.length) {
+    box.innerHTML = `<div class="empty">No hay productos con esa búsqueda.</div>`;
+    return;
+  }
+  box.innerHTML = results.map((p) => `
+    <article class="product ${state.gifts[p.id] ? "gifted" : ""}">
+      <div style="flex:1">
+        <div class="sys-top">
+          <span class="code">${p.kind === "combo" ? "Combo" : p.code}</span>
+          <span class="price">${money(p.price)}</span>
+        </div>
+        <p class="name">${p.name}</p>
+      </div>
+      <div class="card-actions">
+        ${state.gifts[p.id] ? `<div class="qty">
+          <button class="minus" type="button" data-gift-dec="${p.id}">−</button>
+          <span>${state.gifts[p.id]}</span>
+          <button type="button" data-gift="${p.id}">+</button>
+        </div>` : `<button class="gift-btn" type="button" data-gift="${p.id}">Agregar</button>`}
+        ${state.gifts[p.id] ? `<button class="remove-gift" type="button" data-ungift="${p.id}">Quitar</button>` : ""}
+      </div>
+    </article>
+  `).join("");
+}
+
+function openGiftPicker() {
+  state.giftQuery = "";
+  const input = document.getElementById("giftSearch");
+  if (input) input.value = "";
+  renderGiftPicker();
+  document.getElementById("giftSheet").hidden = false;
+}
+
+function closeGiftPicker() {
+  document.getElementById("giftSheet").hidden = true;
 }
 
 async function copyText() {
@@ -467,6 +619,98 @@ async function shareQuote() {
     catch (e) {}
   }
   copyText();
+}
+
+function downloadBlob(blob, filename) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1500);
+}
+
+async function shareFile(blob, filename, mime) {
+  const file = new File([blob], filename, { type: mime });
+  if (navigator.canShare && navigator.canShare({ files: [file] })) {
+    try {
+      await navigator.share({
+        files: [file],
+        title: "Cotización Royal Prestige",
+        text: "Cotización Royal Prestige"
+      });
+      return;
+    } catch (e) {
+      if (e && e.name === "AbortError") return;
+    }
+  }
+  downloadBlob(blob, filename);
+  toast("Archivo descargado");
+}
+
+async function renderExportCanvas() {
+  const c = calc();
+  if (!c.items.length) throw new Error("empty");
+  const root = document.getElementById("exportRoot");
+  root.innerHTML = quoteContentHTML(c, false);
+  if (document.fonts && document.fonts.ready) await document.fonts.ready;
+  if (typeof html2canvas !== "function") throw new Error("html2canvas");
+  return html2canvas(root, {
+    backgroundColor: "#fffdf8",
+    scale: 2,
+    useCORS: true,
+    logging: false
+  });
+}
+
+function canvasToBlob(canvas, type, quality) {
+  return new Promise((resolve, reject) => {
+    canvas.toBlob((blob) => blob ? resolve(blob) : reject(new Error("blob")), type, quality);
+  });
+}
+
+async function exportQuoteImage() {
+  try {
+    toast("Preparando imagen…");
+    const canvas = await renderExportCanvas();
+    const blob = await canvasToBlob(canvas, "image/png");
+    window.__lastExport = { kind: "png", blob };
+    await shareFile(blob, "Cotizacion-Royal-Prestige.png", "image/png");
+  } catch (e) {
+    toast("No se pudo crear la imagen");
+  }
+}
+
+async function exportQuotePdf() {
+  try {
+    toast("Preparando PDF…");
+    const canvas = await renderExportCanvas();
+    const jsPDF = window.jspdf && window.jspdf.jsPDF;
+    if (!jsPDF) throw new Error("jspdf");
+    const pdf = new jsPDF({ unit: "pt", format: "a4", orientation: "portrait" });
+    const pageW = pdf.internal.pageSize.getWidth();
+    const pageH = pdf.internal.pageSize.getHeight();
+    const imgW = pageW;
+    const imgH = canvas.height * imgW / canvas.width;
+    const img = canvas.toDataURL("image/jpeg", 0.92);
+    let heightLeft = imgH;
+    let position = 0;
+    pdf.addImage(img, "JPEG", 0, position, imgW, imgH);
+    heightLeft -= pageH;
+    while (heightLeft > 8) {
+      position = heightLeft - imgH;
+      pdf.addPage();
+      pdf.addImage(img, "JPEG", 0, position, imgW, imgH);
+      heightLeft -= pageH;
+    }
+    const blob = pdf.output("blob");
+    window.__lastExport = { kind: "pdf", blob };
+    await shareFile(blob, "Cotizacion-Royal-Prestige.pdf", "application/pdf");
+  } catch (e) {
+    toast("No se pudo crear el PDF");
+  }
 }
 
 function updateFree() {
@@ -494,7 +738,7 @@ function updateFree() {
 }
 
 function onClick(e) {
-  const t = e.target.closest("button, [data-close-quote]");
+  const t = e.target.closest("button, [data-close-quote], [data-close-gift]");
   if (!t) return;
   if (t.dataset.tab) {
     state.tab = t.dataset.tab;
@@ -504,6 +748,10 @@ function onClick(e) {
   }
   if (t.dataset.add) add(t.dataset.add);
   if (t.dataset.dec) setQty(t.dataset.dec, (state.cart[t.dataset.dec] || 0) - 1);
+  if (t.dataset.gift) addGift(t.dataset.gift);
+  if (t.dataset.giftDec) setGiftQty(t.dataset.giftDec, (state.gifts[t.dataset.giftDec] || 0) - 1);
+  if (t.dataset.ungift) setGiftQty(t.dataset.ungift, 0);
+  if (t.dataset.openGift != null) openGiftPicker();
   if (t.dataset.cat) { state.category = t.dataset.cat; renderCatalog(); }
   if (t.dataset.term) { state.term = Number(t.dataset.term); save(); render(); }
   if (t.dataset.applyDiscount != null) {
@@ -517,8 +765,11 @@ function onClick(e) {
   if (t.dataset.quote != null) showQuote();
   if (t.dataset.copy != null) copyText();
   if (t.dataset.share != null) shareQuote();
+  if (t.dataset.sharePdf != null) exportQuotePdf();
+  if (t.dataset.shareImage != null) exportQuoteImage();
   if (t.dataset.clear != null) {
     state.cart = {};
+    state.gifts = {};
     state.discount = 0;
     state.anticipoManual = null;
     save();
@@ -528,6 +779,7 @@ function onClick(e) {
     const entry = historyList()[Number(t.dataset.hist)];
     if (entry && entry.snapshot) {
       Object.assign(state, entry.snapshot);
+      if (!state.gifts) state.gifts = {};
       state.tab = "cierre";
       save();
       render();
@@ -537,12 +789,17 @@ function onClick(e) {
   if (t.id === "dockOpen") { state.tab = "cierre"; render(); window.scrollTo(0, 0); }
   if (t.id === "presBtn") { state.presentation = !state.presentation; render(); }
   if (t.hasAttribute("data-close-quote")) closeQuote();
+  if (t.hasAttribute("data-close-gift")) closeGiftPicker();
 }
 
 function onInput(e) {
   if (e.target.id === "search") {
     state.search = e.target.value;
     renderCatalog();
+  }
+  if (e.target.id === "giftSearch") {
+    state.giftQuery = e.target.value;
+    renderGiftPicker();
   }
   if (e.target.id === "clientName") {
     state.client = e.target.value;
