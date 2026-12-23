@@ -1,0 +1,446 @@
+       2026                                        LISTA PRECIOS AL PÚBLICO
+                                                                 TERRITORIO ARANGOS EAGLE NET
+                                                                          🇨🇴 COLOMBIA 🇨🇴
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      CO1451       ROYAL PRESTIGE OLLA DE PRESION-6L     $ 4.503.361    $ 855.639     $ 5.359.000    $ 267.950     $ 5.091.050         $ 486.704     $ 345.173     $ 254.553
+MRCH      CO1455       ROYAL PRESTIGE OLLA DE PRESION-10L    $ 5.041.176    $ 957.824     $ 5.999.000    $ 299.950     $ 5.699.050         $ 544.829     $ 386.396     $ 284.953
+PREM      PR6100     TAPA OLLA PRESION PROGRAMA UPGRADE      $ 1.259.664    $ 239.336     $ 1.499.000    $ 74.950      $ 1.424.050         $ 136.139      $ 96.551      $ 71.203
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      CO4606      SC ESENCIAL 5PZ C/RECET & RSHINE CO    $ 5.461.345    $ 1.037.655   $ 6.499.000    $ 324.950     $ 6.174.050         $ 590.239     $ 418.601     $ 308.703
+MRCH      CO4616     SC COMPLEMENT 5PZ C/RECET&RSHINE CO     $ 6.637.815    $ 1.261.185   $ 7.899.000    $ 394.950     $ 7.504.050         $ 717.387     $ 508.775     $ 375.203
+MRCH      CO4626      SC CLASICO 7PZ C/ RECET & RSHINE CO    $ 8.318.487    $ 1.580.513   $ 9.899.000    $ 494.950     $ 9.404.050         $ 899.027     $ 637.595     $ 470.203
+MRCH      CO4636      SC ESPECIAL 8PZ C/RECET & RSHINE CO    $ 10.503.361   $ 1.995.639   $ 12.499.000   $ 624.950     $ 11.874.050        $ 1.135.159   $ 805.061     $ 593.703
+MRCH      CO4646      SC FAMILIAR 10PZ C/RECET &RSHINE CO    $ 12.184.034   $ 2.314.966   $ 14.499.000   $ 724.950     $ 13.774.050        $ 1.316.799   $ 933.881     $ 688.703
+MRCH      CO4656     SC PROFESIONAL 15PZ C/RECT&RSHINECO     $ 16.721.849   $ 3.177.151   $ 19.899.000   $ 994.950     $ 18.904.050        $ 1.807.227   $ 1.281.695   $ 945.203
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      CO4715      OLLA DE 4 CUARTOS/20CM RP CON TAPA     $ 2.738.655    $ 520.345     $ 3.259.000    $ 162.950     $ 3.096.050         $ 295.982     $ 209.912     $ 154.803
+MRCH      CO4725      OLLA DE 8 CUARTOS/26CM RP CON TAPA     $ 3.528.571    $ 670.429     $ 4.199.000    $ 209.950     $ 3.989.050         $ 381.353     $ 270.458     $ 199.453
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      CO4705       OLLA DE 2 CUARTOS/16CM RP SIN TAPA    $ 1.763.866    $ 335.134     $ 2.099.000    $ 104.950     $ 1.994.050         $ 190.631     $ 135.197      $ 99.703
+MRCH      CO4710       OLLA DE 3 CUARTOS/20CM RP SIN TAPA    $ 1.847.899    $ 351.101     $ 2.199.000    $ 109.950     $ 2.089.050         $ 199.713     $ 141.638     $ 104.453
+MRCH      CO4720       OLLA DE 6 CUARTOS/26CM RP SIN TAPA    $ 2.646.218    $ 502.782     $ 3.149.000    $ 157.450     $ 2.991.550         $ 285.992     $ 202.827     $ 149.578
+MRCH      CO4730       SARTEN DE 8"/2CTOS/20CM RP SIN TAPA   $ 1.763.866    $ 335.134     $ 2.099.000    $ 104.950     $ 1.994.050         $ 190.631     $ 135.197      $ 99.703
+MRCH      CO4735       SARTÉN 10,5"/4CTOS/26CM RP SIN TAPA   $ 2.469.748    $ 469.252     $ 2.939.000    $ 146.950     $ 2.792.050         $ 266.920     $ 189.301     $ 139.603
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      CO4800            TAPA PEQUEÑA RP DE 16CM           $ 965.546     $ 183.454     $ 1.149.000    $ 57.450      $ 1.091.550         $ 104.352      $ 74.007      $ 54.578
+MRCH      CO4801            TAPA MEDIANA RP DE 20CM          $ 1.057.983    $ 201.017     $ 1.259.000    $ 62.950      $ 1.196.050         $ 114.342      $ 81.092      $ 59.803
+MRCH      CO4802            TAPA GRANDE RP DE 26 CM          $ 1.142.017    $ 216.983     $ 1.359.000    $ 67.950      $ 1.291.050         $ 123.424      $ 87.533      $ 64.553
+MRCH      CO4803      TAPA ALTA CON BASE COCCIÓN RP -26CM    $ 2.100.000    $ 399.000     $ 2.499.000    $ 124.950     $ 2.374.050         $ 226.959     $ 160.961     $ 118.703
+MRCH      CO4804          TAPA GOURMET RP DE 8"/20CM          $ 553.782     $ 105.218      $ 659.000     $ 32.950       $ 626.050           $ 59.850      $ 42.446      $ 31.303
+MRCH      CO4805          TAPA GOURMET RP DE 10"/24CM         $ 588.235      $ 111.765     $ 700.000     $ 35.000       $ 665.000           $ 63.574      $ 45.087      $ 33.250
+MRCH      CO4810                TAPA RP DE 35 CM             $ 1.142.017    $ 216.983     $ 1.359.000    $ 67.950      $ 1.291.050         $ 123.424      $ 87.533      $ 64.553
+PREM      PR0025          ROYAL PRESTIGE PERFECT POP          $ 604.202     $ 114.798      $ 719.000     $ 35.950       $ 683.050           $ 65.300      $ 46.311      $ 34.153
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      CO4807         COLADOR PEQUEÑO RP DE 20CM          $ 1.419.328    $ 269.672     $ 1.689.000    $ 84.450      $ 1.604.550         $ 153.395     $ 108.788      $ 80.228
+MRCH      CO4808          COLADOR GRANDE RP DE 26 CM         $ 1.679.832    $ 319.168     $ 1.999.000    $ 99.950      $ 1.899.050         $ 181.549     $ 128.756      $ 94.953
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      CO4840        PAELLERA DE 14"/35CM RP CON TAPA     $ 4.116.807    $ 782.193     $ 4.899.000    $ 244.950     $ 4.654.050         $ 444.927     $ 315.545     $ 232.703
+MRCH      CO4780        PAELLERA DE 10"/26CM RP CON TAPA     $ 2.558.824    $ 486.176     $ 3.045.000    $ 152.250     $ 2.892.750         $ 276.547     $ 196.128     $ 144.638
+MRCH      CO0101                RP CHOCOLATERA               $ 1.847.899    $ 351.101     $ 2.199.000    $ 109.950     $ 2.089.050         $ 199.713     $ 141.638     $ 104.453
+MRCH      CO4911            ROYAL PRESTIGE MULTIPAN          $ 3.780.672    $ 718.328     $ 4.499.000    $ 224.950     $ 4.274.050         $ 408.599     $ 289.781     $ 213.703
+PREM      PR2124           CACEROLA ROYAL PRESTIGE           $ 1.150.420    $ 218.580     $ 1.369.000    $ 68.450      $ 1.300.550         $ 124.333      $ 88.177      $ 65.028
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      CO9660         OLLA RP DE 12 QT/30CM CON TAPA      $ 3.797.479    $ 721.521     $ 4.519.000    $ 225.950     $ 4.293.050         $ 410.416     $ 291.069     $ 214.653
+MRCH      CO9675         OLLA RP DE 20 QT/35CM CON TAPA      $ 4.116.807    $ 782.193     $ 4.899.000    $ 244.950     $ 4.654.050         $ 444.927     $ 315.545     $ 232.703
+MRCH      CO9680         OLLA RP DE 30 QT/38CM CON TAPA      $ 4.957.143    $ 941.857     $ 5.899.000    $ 294.950     $ 5.604.050         $ 535.747     $ 379.955     $ 280.203
+MRCH      CO6589        PAVERA OVALADA ROYAL PRESTIGE        $ 4.116.807    $ 782.193     $ 4.899.000    $ 244.950     $ 4.654.050         $ 444.927     $ 315.545     $ 232.703
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      CO9740      6PC SET DER EFECTO PIEDRA+3PZ UTEN     $ 8.150.420    $ 1.548.580   $ 9.699.000    $ 484.950     $ 9.214.050         $ 880.863     $ 624.713     $ 460.703
+MRCH      CO9736      8" DER SARTEN EFECT PIEDRA+3PZ UTEN    $ 2.469.748    $ 469.252     $ 2.939.000    $ 146.950     $ 2.792.050         $ 266.920     $ 189.301     $ 139.603
+MRCH      CO9738      10" DER SARTN EFECT PIEDRA+3PZ UTEN    $ 3.108.403    $ 590.597     $ 3.699.000    $ 184.950     $ 3.514.050         $ 335.943     $ 238.253     $ 175.703
+MRCH      CO9739      12" DER SARTN EFECT PIEDRA+3PZ UTEN    $ 3.696.639    $ 702.361     $ 4.399.000    $ 219.950     $ 4.179.050         $ 399.517     $ 283.340     $ 208.953
+MISC      SP0098       JUEGO UTENSILIOS 3PZ EASY RELEASE      $ 475.630      $ 90.370      $ 566.000     $ 28.300       $ 537.700           $ 51.404      $ 36.456      $ 26.885
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      CO9780      RP EASY RELEASE OLLAS&SARTEN 6 PZS     $ 9.352.101    $ 1.776.899   $ 11.129.000   $ 556.450     $ 10.572.550        $ 1.010.736   $ 716.819     $ 528.628
+MRCH      CO9777      2QT/18CM ER OLLA C/TAPAVDRIO/3PZUTE    $ 3.352.101    $ 636.899     $ 3.989.000    $ 199.450     $ 3.789.550         $ 362.281     $ 256.931     $ 189.478
+MRCH      CO9778       3QT/20CM ER OLLA C/TAPAVDRIO/3PZUT    $ 3.612.605    $ 686.395     $ 4.299.000    $ 214.950     $ 4.084.050         $ 390.435     $ 276.899     $ 204.203
+MRCH      CO9779      3,5QT/26CM ER SAUTE/TPAVDRIO/3PZUTE    $ 4.234.454    $ 804.546     $ 5.039.000    $ 251.950     $ 4.787.050         $ 457.642     $ 324.562     $ 239.353
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      CO4650     JUEGO DE SARTENES GOURMET RP DE 4PZ     $ 4.621.008    $ 877.992     $ 5.499.000    $ 274.950     $ 5.224.050         $ 499.419     $ 354.191     $ 261.203
+MRCH      CO4745      SARTÉN GOURMET DE 8"/20CM RP C/TAPA    $ 2.293.277    $ 435.723     $ 2.729.000    $ 136.450     $ 2.592.550         $ 247.848     $ 175.775     $ 129.628
+MRCH      CO4750      SARTÉN GOURMET 10"/24CM RP CON TAPA    $ 2.822.689    $ 536.311     $ 3.359.000    $ 167.950     $ 3.191.050         $ 305.064     $ 216.353     $ 159.553
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      CO9685          PLANCHA DOBLE DE 18"X10" RP        $ 2.646.218    $ 502.782     $ 3.149.000    $ 157.450     $ 2.991.550         $ 285.992     $ 202.827     $ 149.578
+MRCH      CO9686        PARRILLA REDONDA DE 12"/30CM- RP     $ 2.293.277    $ 435.723     $ 2.729.000    $ 136.450     $ 2.592.550         $ 247.848     $ 175.775     $ 129.628
+MRCH      CO9687         PLANCHA SENCILLA (11"/28CM) RP      $ 1.852.101    $ 351.899     $ 2.204.000    $ 110.200     $ 2.093.800         $ 200.167     $ 141.960     $ 104.690
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      CU0831       RP ALL-IN-ONE BLOQUE DE CUCHILLOS     $ 7.142.017    $ 1.356.983   $ 8.499.000    $ 424.950     $ 8.074.050         $ 771.879     $ 547.421     $ 403.703
+MRCH      CU0800          RP JUEGO DE CUCHILLOS 5PZS         $ 2.436.134    $ 462.866     $ 2.899.000    $ 144.950     $ 2.754.050         $ 263.287     $ 186.725     $ 137.703
+MRCH      CU0148         CUCHILLO SANTOKU DAMASCUS 5”        $ 1.259.664    $ 239.336     $ 1.499.000    $ 74.950      $ 1.424.050         $ 136.139      $ 96.551      $ 71.203
+MRCH      CU0815          RP JUEGO PARA REBANAR 4PZS         $ 1.763.866    $ 335.134     $ 2.099.000    $ 104.950     $ 1.994.050         $ 190.631     $ 135.197      $ 99.703
+MRCH      CU0056           RP BLOQUE PARA CUCHILLOS          $ 1.587.395    $ 301.605     $ 1.889.000    $ 94.450      $ 1.794.550         $ 171.559     $ 121.670      $ 89.728
+MRCH      CU0740      JGO DE 4 CUCHILLOS PARA CHURRASCO      $ 1.326.891    $ 252.109     $ 1.579.000    $ 78.950      $ 1.500.050         $ 143.405     $ 101.703      $ 75.003
+MRCH      CU0820       RP JGO CUCHILLOS PARA CARNE 4 PZS     $ 1.326.891    $ 252.109     $ 1.579.000    $ 78.950      $ 1.500.050         $ 143.405     $ 101.703      $ 75.003
+PREM      PR1841         AFILADOR DE CUCHILLOS RP INOX       $ 1.057.983    $ 201.017     $ 1.259.000    $ 62.950      $ 1.196.050         $ 114.342      $ 81.092      $ 59.803
+MRCH      CU0825             RP HACHA DE COCINA 7"            $ 705.042     $ 133.958      $ 839.000     $ 41.950       $ 797.050           $ 76.198      $ 54.040      $ 39.853
+MRCH      CU0810          RP CUCHILLO PARA PELAR 2,75"        $ 528.571     $ 100.429      $ 629.000     $ 31.450       $ 597.550           $ 57.126      $ 40.514      $ 29.878
+MRCH      CU0814            RP CUCHILLO MULTIUSO 5"           $ 621.008     $ 117.992      $ 739.000     $ 36.950       $ 702.050           $ 67.116      $ 47.599      $ 35.103
+MISC      SP0296             RP CUCHILLO SANTOKU 5"           $ 226.050      $ 42.950      $ 269.000     $ 13.450       $ 255.550           $ 24.431      $ 17.326      $ 12.778
+MISC      SP0297        RP CUCHILLO SANTOKU 3,5" / 8,89 CM    $ 175.630      $ 33.370      $ 209.000     $ 10.450       $ 198.550           $ 18.981      $ 13.462       $ 9.928
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      WF1210     RP FRESCFLOW 100-240V&MINERALIZADOR     $ 11.343.697   $ 2.155.303   $ 13.499.000   $ 674.950     $ 12.824.050        $ 1.225.979   $ 869.471     $ 641.203
+MRCH      WF0419      FILTRO DE AGUA FRESCAPURE 3500 CT      $ 5.032.773    $ 956.227     $ 5.989.000    $ 299.450     $ 5.689.550         $ 543.921     $ 385.751     $ 284.478
+MRCH      WF0545        CARTCH DE RMPLAZO C/BTR-FP3500        $ 503.361      $ 95.639      $ 599.000     $ 29.950       $ 569.050           $ 54.401      $ 38.582      $ 28.453
+PREM      PR2012            2 UNIDADES DE PREFILTRO           $ 503.361      $ 95.639      $ 599.000     $ 29.950       $ 569.050           $ 54.401      $ 38.582      $ 28.453
+PREM      PR2013        1 UNIDAD FILTRO OSMOSIS INVERSA      $ 1.259.664    $ 239.336     $ 1.499.000    $ 74.950      $ 1.424.050         $ 136.139      $ 96.551      $ 71.203
+PREM      PR2014      1UND MINERALIZADOR 1UND FILTRO CARB     $ 251.261      $ 47.739      $ 299.000     $ 14.950       $ 284.050           $ 27.155      $ 19.259      $ 14.203
+MISC      RP6196      VALVULA DE METAL - MANGUERA SIMPLE      $ 209.244      $ 39.756      $ 249.000     $ 12.450       $ 236.550           $ 22.614      $ 16.038      $ 11.828
+ -             -                        -                         -              -             -             -                -                 -             -             -
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+PREM      PR2614     MAQUINA DE ENSALADAS ROYAL PRESTIGE     $ 2.856.303    $ 542.697     $ 3.399.000    $ 169.950     $ 3.229.050         $ 308.697     $ 218.930     $ 161.453
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      JU0038     EXTRACTOR DE JUGOS RP CON RECETARIO     $ 6.637.815    $ 1.261.185   $ 7.899.000    $ 394.950     $ 7.504.050         $ 717.387     $ 508.775     $ 375.203
+PREM      PR1460        3 COLADORES EXTRACTOR JUGO RP        $ 1.091.597    $ 207.403     $ 1.299.000    $ 64.950      $ 1.234.050         $ 117.975      $ 83.669      $ 61.703
+PREM      PR1459      EXPRIMIDOR DE JUGO ROYAL PRESTIGE       $ 705.042     $ 133.958      $ 839.000     $ 41.950       $ 797.050           $ 76.198      $ 54.040      $ 39.853
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      ES0082       RP POWER BLENDER MAX 120-127V VPU     $ 4.116.807    $ 782.193     $ 4.899.000    $ 244.950     $ 4.654.050         $ 444.927     $ 315.545     $ 232.703
+PREM      PE0050        JARRA TRITAN COMPLETA RP PB MAX      $ 1.259.664    $ 239.336     $ 1.499.000    $ 74.950      $ 1.424.050         $ 136.139      $ 96.551      $ 71.203
+PREM      PE0051             RP MAX CUP (2) C/ASPAS          $ 1.259.664    $ 239.336     $ 1.499.000    $ 74.950      $ 1.424.050         $ 136.139      $ 96.551      $ 71.203
+PREM      PE0040        RP FRESH MAX / ADAPTADOR TIPO A      $ 1.091.597    $ 207.403     $ 1.299.000    $ 64.950      $ 1.234.050         $ 117.975      $ 83.669      $ 61.703
+ DILIGENCIAR LOS 4
+      CODIGOS                  PAQUETE ESPECIAL              $ 6.637.815    $ 1.261.185   $ 7.899.000    $ 394.950     $ 7.504.050         $ 717.387     $ 508.775     $ 375.203
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      ES4200      RP PBGO PLS TIPOA C/BATIDOR&CEPILLO    $ 3.276.471    $ 622.529     $ 3.899.000    $ 194.950     $ 3.704.050         $ 354.107     $ 251.135     $ 185.203
+PREM      PE0028     CONJUNTO PICADORA Y TAZA-BLENDER GO      $ 839.496     $ 159.504      $ 999.000     $ 49.950       $ 949.050           $ 90.729      $ 64.346      $ 47.453
+ DILIGENCIAR LOS 2
+      CODIGOS
+                               PAQUETE ESPECIAL              $ 3.696.639    $ 702.361     $ 4.399.000    $ 219.950     $ 4.179.050         $ 399.517     $ 283.340     $ 208.953
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      ES0133               RP PRECISION COOK             $ 4.116.807    $ 782.193     $ 4.899.000    $ 244.950     $ 4.654.050         $ 444.927     $ 315.545     $ 232.703
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MRCH      CO0902           ROYAL PRESTIGE EXPERTEA           $ 2.436.134    $ 462.866     $ 2.899.000    $ 144.950     $ 2.754.050         $ 263.287     $ 186.725     $ 137.703
+MRCH      CO2106            ROYAL PRESTIGE BARISTA           $ 2.436.134    $ 462.866     $ 2.899.000    $ 144.950     $ 2.754.050         $ 263.287     $ 186.725     $ 137.703
+PREM      PR2129      CAFETRA ESPRESSO 10 TAZS DBLE PARED    $ 1.091.597    $ 207.403     $ 1.299.000    $ 64.950      $ 1.234.050         $ 117.975      $ 83.669      $ 61.703
+PREM      PR2128     CAFETER ESPRSSO 4 TAZAS DOBLE PARED      $ 839.496     $ 159.504      $ 999.000     $ 49.950       $ 949.050           $ 90.729      $ 64.346      $ 47.453
+MISC      SP0135        JGO DE 4 TAZAS CON PARED DOBLE        $ 478.151      $ 90.849      $ 569.000     $ 28.450       $ 540.550           $ 51.677      $ 36.649      $ 27.028
+PREM      PR2134            KIT COMPLETO BARISTART            $ 444.538      $ 84.462      $ 529.000     $ 26.450       $ 502.550           $ 48.044      $ 34.073      $ 25.128
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MISC      SP2551          ROYAL PRESTIGE SMART TEMP           $ 200.840      $ 38.160      $ 239.000      $ 11.950      $ 227.050           $ 21.706      $ 15.394      $ 11.353
+MISC      SP1850         DESTAPADOR PRECISION SERIES          $ 200.840      $ 38.160      $ 239.000      $ 11.950      $ 227.050           $ 21.706      $ 15.394      $ 11.353
+MISC      SP1854           PELADOR PRECISION SERIES           $ 200.840      $ 38.160      $ 239.000      $ 11.950      $ 227.050           $ 21.706      $ 15.394      $ 11.353
+MISC      SP1860       PELADOR VERTICAL PRECISION SERIES      $ 200.840      $ 38.160      $ 239.000      $ 11.950      $ 227.050           $ 21.706      $ 15.394      $ 11.353
+MISC      SP1851           RALLADOR PRECISION SERIES          $ 200.840      $ 38.160      $ 239.000      $ 11.950      $ 227.050           $ 21.706      $ 15.394      $ 11.353
+MISC      SP1852           ESPÁTULA PRECISION SERIES          $ 226.050      $ 42.950      $ 269.000     $ 13.450       $ 255.550           $ 24.431      $ 17.326      $ 12.778
+MISC      SP1859      ESPÁTULA P/HELADOS PRECISION SERIES     $ 226.050      $ 42.950      $ 269.000     $ 13.450       $ 255.550           $ 24.431      $ 17.326      $ 12.778
+MISC      SP1856          CORTAPIZZA PRECISION SERIES         $ 226.050      $ 42.950      $ 269.000     $ 13.450       $ 255.550           $ 24.431      $ 17.326      $ 12.778
+MISC      SP1853       BATIDOR DE GLOBO PRECISION SERIES      $ 251.261      $ 47.739      $ 299.000     $ 14.950       $ 284.050           $ 27.155      $ 19.259      $ 14.203
+MISC      SP1857         MACHACADOR PRECISION SERIES          $ 251.261      $ 47.739      $ 299.000     $ 14.950       $ 284.050           $ 27.155      $ 19.259      $ 14.203
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MISC      SP0081       NVO JGO P/SERVIR DELUXE 3PZS-430SS     $ 175.630      $ 33.370      $ 209.000     $ 10.450       $ 198.550           $ 18.981      $ 13.462       $ 9.928
+MISC      SP0091      NVO JGO P/SRVIR COMPLMNTR 3PZ-430SS     $ 175.630      $ 33.370      $ 209.000     $ 10.450       $ 198.550           $ 18.981      $ 13.462       $ 9.928
+MISC      SP1861       JGO, DE 2 ESPÁTULAS DE SILICONA PS     $ 343.697      $ 65.303      $ 409.000     $ 20.450       $ 388.550           $ 37.145      $ 26.344      $ 19.428
+PREM      PR0709       JGO CUBRTOS AMERICN-24PZS-18/8 CO      $ 721.849     $ 137.151      $ 859.000     $ 42.950       $ 816.050           $ 78.014      $ 55.328      $ 40.803
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MISC      SP0111      6 RECIPIENTES RP C/CAPCDAD DE 2 TZS     $ 217.647      $ 41.353      $ 259.000     $ 12.950       $ 246.050           $ 23.522      $ 16.682      $ 12.303
+MISC      SP0261      JGO, AZUCAR/JARRO P/LECHE ACERO-2PZ     $ 268.067      $ 50.933      $ 319.000     $ 15.950       $ 303.050           $ 28.972      $ 20.547      $ 15.153
+MISC      SP0113       RECIPIENTES DE COMIDA RP - 8 PIEZAS    $ 268.067      $ 50.933      $ 319.000     $ 15.950       $ 303.050           $ 28.972      $ 20.547      $ 15.153
+MISC      SP0252      JGO, DE 2 COPAS P/HELADO C/PARD DBL     $ 352.101      $ 66.899      $ 419.000     $ 20.950       $ 398.050           $ 38.054      $ 26.988      $ 19.903
+MISC      SP0068      TAZÓN 5 CUARTOS PARED DOBLE + TAPA      $ 436.134      $ 82.866      $ 519.000     $ 25.950       $ 493.050           $ 47.136      $ 33.429      $ 24.653
+MISC      SP0254      JGO DE RECIPIENTES P/HELADO-4PIEZAS     $ 528.571     $ 100.429      $ 629.000     $ 31.450       $ 597.550           $ 57.126      $ 40.514      $ 29.878
+MISC      SP0066      TAZÓN MEZCLAR 10QT C/BASE SILICONA      $ 587.395      $ 111.605     $ 699.000     $ 34.950       $ 664.050           $ 63.483      $ 45.023      $ 33.203
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MISC       LT2203          RECETARIO ROYAL PRESTIGE           $ 25.210        $ 4.790      $ 30.000       $ 1.500        $ 28.500            $ 2.725       $ 1.932       $ 1.425
+MISC       LT2209        RECETARIO RP POWER BLENDER           $ 88.235       $ 16.765      $ 105.000      $ 5.250        $ 99.750            $ 9.536       $ 6.763       $ 4.988
+MISC       LT2179        RECETARIO OLLA DE PRESION RP         $ 69.748       $ 13.252      $ 83.000       $ 4.150        $ 78.850            $ 7.538       $ 5.346       $ 3.943
+MISC       LT5260          LIBRO DE RECETAS EXPERTEA          $ 69.748       $ 13.252      $ 83.000       $ 4.150        $ 78.850            $ 7.538       $ 5.346       $ 3.943
+MISC       LT0006           CATALOGO DE PRODUCTOS             $ 60.504       $ 11.496      $ 72.000       $ 3.600        $ 68.400            $ 6.539       $ 4.638       $ 3.420
+MISC      SP5059                 ROYALSHINE BZ                $ 60.504       $ 11.496      $ 72.000       $ 3.600        $ 68.400            $ 6.539       $ 4.638       $ 3.420
+MISC      SP0305           BASE MAGNÉTICA PARA OLLAS          $ 209.244      $ 39.756      $ 249.000     $ 12.450       $ 236.550           $ 22.614      $ 16.038      $ 11.828
+
+
+
+
+                                                              PRECIO                       PRECIO        ANTICIPO      SALDO A                           CUOTAS
+CTG      CODIGO          DESCRIPCION DEL PRODUCTO                              IVA
+                                                              COMPRA                       TOTAL          MIN 5%      FINANCIAR            12 MESES      18 MESES      27 MESES
+MISC      SP0145           RECIPIENTE PARA UTENSILIOS         $ 175.630      $ 33.370      $ 209.000     $ 10.450       $ 198.550           $ 18.981      $ 13.462       $ 9.928
+PREM      PR0008       TABLA DE BAMBÚ CON BORDE SILICONA      $ 562.185     $ 106.815      $ 669.000     $ 33.450       $ 635.550           $ 60.759      $ 43.090      $ 31.778
+PREM      PR0021      TABLA P/CORTAR D/BAMBÚ PEQ C/SILICN     $ 419.328      $ 79.672      $ 499.000     $ 24.950       $ 474.050           $ 45.319      $ 32.141      $ 23.703
+PREM      PR4902              MIXING BOWLS 3 PZAS             $ 755.462     $ 143.538      $ 899.000     $ 44.950       $ 854.050           $ 81.647      $ 57.905      $ 42.703
+PREM      PR4904               MIXING BOWLS 4 PZS            $ 1.091.597    $ 207.403     $ 1.299.000    $ 64.950      $ 1.234.050         $ 117.975      $ 83.669      $ 61.703
+MRCH      CO4900              MIXING BOWLS 5 PZAS            $ 2.015.966    $ 383.034     $ 2.399.000    $ 119.950     $ 2.279.050         $ 217.877     $ 154.520     $ 113.953
+PREM      PR2675     HERVIDOR 1/2 CUARTO-RP-MANGO NEGRO       $ 587.395      $ 111.605     $ 699.000     $ 34.950       $ 664.050           $ 63.483      $ 45.023      $ 33.203
+PREM      PR2685      HERVIDOR 1 CUARTO-RP-MANGO NEGRO        $ 705.042     $ 133.958      $ 839.000     $ 41.950       $ 797.050           $ 76.198      $ 54.040      $ 39.853
+PREM      PR0196       JGO DE UTENSILIOS DE COCINA-6 PZAS     $ 881.513     $ 167.487     $ 1.049.000    $ 52.450       $ 996.550           $ 95.270      $ 67.566      $ 49.828
+
+
+
+
+                                                               PRECIO                       PRECIO                    DESCRIPCION           PRECIO                       PRECIO
+CTG       CODIGO            DESCRIPCION DEL PRODUCTO                            IVA                       CODIGO                                             IVA
+                                                               COMPRA                       TOTAL                    DEL PRODUCTO           COMPRA                       TOTAL
+                                                                                                                      MANGO LATERAL-
+MISC      RP4802            ROYAL PRESTIGE VÁLVULA            $ 57.983       $ 11.017      $ 69.000       RP4658     PAELLERA 20CTS RP     $ 125.210      $ 23.790     $ 149.000
+                                                                                                                        MANGO LATRL-
+MISC      RP5405      AGARRADERA COMPLETA P/TAPA 5-9 CPS      $ 83.193       $ 15.807      $ 99.000       RP4425       SARTÉN-10" 6 Y 8    $ 125.210      $ 23.790     $ 149.000
+                                                                                                                           CTS-5C
+                                                                                                                      MANGO P/SARTÉN
+MISC      SP0386     ARO P/AGARRADERA MED 16CM20CM-ROJO        $ 6.639        $ 1.261       $ 7.900       RP4463      GOURMET DE 10"/      $ 234.454      $ 44.546     $ 279.000
+                                                                                                                          24CM
+                                                                                                                      MANGO P/SARTÉN
+MISC      SP0393      ARO AGARRADERA GRND 263035CM-ROJO        $ 6.639        $ 1.261       $ 7.900       RP4464      GOURMET DE 12"/      $ 234.454      $ 44.546     $ 279.000
+                                                                                                                          30CM
+                                                                                                                      MANGO P/SARTÉN
+MISC      SP0488            ARO PARA TAPA ALTA - ROJO         $ 116.807      $ 22.193      $ 139.000      RP4462      GOURMET DE 8"/       $ 217.647      $ 41.353     $ 259.000
+                                                                                                                          20CM
+
+                                                                                                                     MANGO RP DE OLLA
+MISC      SP2420               ARO DE 16 CM-ROJO              $ 66.387       $ 12.613      $ 79.000       RP4904      3QT Y SARTÉN 8"      $ 192.437      $ 36.563     $ 229.000
+
+                                                                                                                        MANGO RP DE
+MISC      SP2440               ARO DE 20 CM-ROJO              $ 74.790       $ 14.210      $ 89.000       RP4906      SARTÉN 10,5"/26CM    $ 192.437      $ 36.563     $ 229.000
+                                                                                                                       MANGO RP PARA
+MISC      SP2460               ARO DE 26 CM-ROJO              $ 83.193       $ 15.807      $ 99.000       RP4910      SARTÉN GOURMET       $ 192.437      $ 36.563     $ 229.000
+                                                                                                                           DE 10"
+                                                                                                                       MANGO RP PARA
+MISC      SP2480               ARO DE 35 CM-ROJO              $ 133.613      $ 25.387      $ 159.000      RP4909      SARTÉN GOURMET       $ 192.437      $ 36.563     $ 229.000
+                                                                                                                           DE 8"
+
+                                                                                                                       MANGO- PLANCH
+MISC      RP0160       3 ADAPTADORES PARA FILTRO DE AGUA      $ 105.042      $ 19.958      $ 125.000      RP4672     SNCILLA 11"/25CM RP   $ 234.454      $ 44.546     $ 279.000
+                                                                                                                          MOTOR
+MISC      RP4664       AGAR LATER-PARILA REDNDA-12"/30" RP    $ 116.807      $ 22.193      $ 139.000      RP3610     (BASE)MAXTRACTR/      $ 671.429     $ 127.571     $ 799.000
+                                                                                                                         RP JUICER
+
+                                                                                                                      OLLA A PRESIÓN 4
+MISC      RP4451      AGAR LATERAL-PLANCHA DOBLE- 18"X10"     $ 116.807      $ 22.193      $ 139.000      RP1271      JUNTAS TÓRICAS        $ 41.176       $ 7.824      $ 49.000
+
+                                                                                                                     PERILLA TAPA VIDRIO
+MRCH      RP5460       AGARR, LARGA - 1,5CT Y 2 CTS-5CAPAS    $ 268.067      $ 50.933      $ 319.000      RP0003       - EASY RELEASE      $ 116.807      $ 22.193     $ 139.000
+
+                                                                                                                     PIEZA PARA LIMPIAR
+MISC      RP5465       AGARR, LARGA -3QT&SARTÉN 8" - 5 CPS    $ 234.454      $ 44.546      $ 279.000      RP3617       MAXT/RPJUICER       $ 116.807      $ 22.193     $ 139.000
+
+                                                                                                                     PRESIONADOR DEL
+MISC      RP5405      AGARRADERA COMPLETA P/TAPA 5-9 CPS      $ 234.454      $ 44.546      $ 279.000      RP3605       MAXTRACTOR           $ 83.193      $ 15.807      $ 99.000
+                                                                                                                       PRESIONADOR
+MISC      RP4650        AGARRADERA COMPLETA P/TAPA RP         $ 108.403      $ 20.597      $ 129.000      RP3414     JARRA DE TRITAN PB     $ 41.176       $ 7.824      $ 49.000
+                                                                                                                            MAX
+
+                                                                                                                     RECIPIENT PULPA S/
+MISC      RP4656        AGARRADERA CORTA PARA 12 QT RP        $ 125.210      $ 23.790      $ 149.000      RP3607     MANIJA MAX/RPJCR      $ 133.613      $ 25.387     $ 159.000
+
+                                                                                                                      RECIPNTE JUGO C/
+MISC      RP4660        AGARRADERA CORTA PARA 30 QT RP        $ 125.210      $ 23.790      $ 149.000      RP3606     MANIJA MAXT/RPJCR     $ 133.613      $ 25.387     $ 159.000
+
+                                                                                                                      ROYAL PRESTIGE
+MISC      RP4905      AGARRADERA RP DE OLLA4QT Y SARTÉ 8"     $ 133.613      $ 25.387      $ 159.000      RP4802         VÁLVULA            $ 57.983      $ 11.017      $ 69.000
+                                                                                                                        RP CUBIERTA
+MISC      RP4913     AGARRADERA RP PARA COLADOR DE 20CM       $ 133.613      $ 25.387      $ 159.000      RP2288      INDICADOR OLLA        $ 57.983      $ 11.017      $ 69.000
+                                                                                                                          PRESIÓN
+
+                                                                                                                       RP EXPERTEA
+MISC      RP4920     AGARRADERA RP PARA COLADOR DE 26CM       $ 133.613      $ 25.387      $ 159.000      RP1259       MANIJA Y BASE       $ 1.007.563   $ 191.437     $ 1.199.000
+                                                                                                                       RP EXTRACTOR
+MISC      RP4908        AGARRADERA RP PARA PAELLERA 14"       $ 142.017      $ 26.983      $ 169.000      RP3629           JUGOS           $ 1.394.118   $ 264.882     $ 1.659.000
+                                                                                                                      ULTRASQUEEZER
+
+                                                                                                                      RP MANGO-NUEVA
+MISC      RP4914      AGARRADERA RP PARA TAPA ALTA 26CM       $ 133.613      $ 25.387      $ 159.000      RP2286     RP OLLA DE PRESION    $ 100.000      $ 19.000     $ 119.000
+
+                                                                                                                     RP POWER BLENDER
+MISC      RP4921       AGARRERA RP PARA PAELLERA DE 10"       $ 133.613      $ 25.387      $ 159.000      RP3338     BASE PAD SILICONA      $ 57.983      $ 11.017      $ 69.000
+
+                                                                                                                     RP POWER BLENDER
+MISC      RP4662      AGRD LATRL-PLANCHA DOBLE-18"X10" RP     $ 125.210      $ 23.790      $ 149.000      RP3336        GASKET TAPA         $ 57.983      $ 11.017      $ 69.000
+
+                                                                                                                     RP POWER BLENDER
+MISC      RP2287      ARO DE SILICONA-NVA RP OLLA PRESION     $ 100.000      $ 19.000      $ 119.000      RP3335          TAPA TJ          $ 100.000      $ 19.000     $ 119.000
+
+                                                                                                                     RP POWER BLENDER
+MISC      RP3417      ARO DE SILICONA/ASPAS/VIDRIO PB MAX      $ 7.563        $ 1.437       $ 9.000       RP3334      TAPON DE TAPA TJ      $ 41.176       $ 7.824      $ 49.000
+
+MISC      RP4907       ASA DE OLLAS 6QT/8QT Y SARTN 10,5"     $ 133.613      $ 25.387      $ 159.000      RP1258      RP TAPA EXPERTA       $ 41.176       $ 7.824      $ 49.000
+
+                                                                                                                      RP TAZA INFUSORA
+MISC      RP4445       ASA OLLA 20QT/PAELLA 14" 5&9 CAPAS     $ 125.210      $ 23.790      $ 149.000      RP1263          EXPERTEA          $ 83.193      $ 15.807      $ 99.000
+
+                                                                                                                       RP VÁVULA PARA
+MISC      RP4900       ASA RP TAPA 16CM+20CM+SARTGOUR8"       $ 108.403      $ 20.597      $ 129.000      RP1257          EXPERTEA          $ 83.193      $ 15.807      $ 99.000
+
+                                                                                                                      TAPA INTELIGENTE
+MISC      RP4901     ASA RP TAPA 26CM+30CM+35CM+SARGM10"      $ 116.807      $ 22.193      $ 139.000      RP3611      DEL MAXTRACTOR        $ 83.193      $ 15.807      $ 99.000
+
+                                                                                                                     TAPA INTELIGENTE P/
+MISC      RP3415        BASE SILICONA LICUADORA PB MAX        $ 41.176        $ 7.824      $ 49.000       RP3636     EXTRACT JUGOS RP      $ 125.210      $ 23.790     $ 149.000
+                                                                                                                      TAPA RETENCION
+MISC      RP3608       CEPILLO PARA LIMPIAR MATR/RPJUICER     $ 41.176        $ 7.824      $ 49.000       RP0022        PARA OLLA A         $ 57.983      $ 11.017      $ 69.000
+                                                                                                                         PRESION
+
+                                                                                                                     TAPÓN DE SILICONA
+MISC      RP3602           COLADOR DEL MAXTRACTOR             $ 578.992     $ 110.008      $ 689.000      RP3609      DEL MAXTRACTOR        $ 15.966       $ 3.034      $ 19.000
+                                                                                                                         TAZON DEL
+MISC      RP3630     COLADOR PARA EXTRACTOR DE JUGOS RP       $ 839.496     $ 159.504      $ 999.000      RP3632       EXTRACTOR DE        $ 567.227     $ 107.773     $ 675.000
+                                                                                                                         JUGOS RP
+
+                                                                                                                         TAZÓN DEL
+MISC      RP0004       DER- ARO PARA TAPA DE VIDRIO 20 CM     $ 100.000      $ 19.000      $ 119.000      RP3604        MAXTRACTOR         $ 301.681      $ 57.319     $ 359.000
+
+                                                                                                                         TOLVA DEL
+MISC      RP0006       DER- ARO PARA TAPA DE VIDRIO 30 CM     $ 167.227      $ 31.773      $ 199.000      RP3600        MAXTRACTOR         $ 209.244      $ 39.756     $ 249.000
+                                                                                                                      TOLVA ENSAMB P/
+MISC      RP8003     EMBUDO P/CAFETERA RP ESPRESSO 10 TZ      $ 41.176        $ 7.824      $ 49.000       RP3628     EXTRACT DE JUGOS      $ 755.462     $ 143.538     $ 899.000
+                                                                                                                             RP
+
+                                                                                                                      ULTRA SQUEEZER
+MISC      RP3637     EMPAQUE P/COLADOR-EXTRACT JUGOS RP        $ 7.563        $ 1.437       $ 9.000       RP3601      DEL MAXTRACTOR       $ 881.513     $ 167.487     $ 1.049.000
+
+                                                                                                                      UNIDAD GIRATORIA
+MISC      RP8004      FILTRO P/CAFETERA RP ESPRESSO 10 TZ     $ 41.176        $ 7.824      $ 49.000       RP3603      DEL MAXTRACTOR       $ 100.000      $ 19.000     $ 119.000
+
+                                                                                                                     UNIDAD GIRATORIA P/
+MISC      RP4668         MANGO DEL HERVIDOR DE 1 QT RP        $ 209.244      $ 39.756      $ 249.000      RP3631     EXTRACT JUGOS RP      $ 167.227      $ 31.773     $ 199.000
+                                                                                                                         UTENS P/
+MISC      RP5455      MANGO DEL HERVIDOR DE 1/2 QT-5 CAPS     $ 209.244      $ 39.756      $ 249.000      RP3633        PRESIONAR-          $ 83.193      $ 15.807      $ 99.000
+                                                                                                                     EXTRACT JUGOS RP
+
+                                                                                                                       VALV, COMPLETA
+MISC      RP4457      MANGO HERVIDOR 1 QT-5 CAPAS NUEVO       $ 234.454      $ 44.546      $ 279.000      RP4410       PARA 5Y9 CAPAS       $ 83.193      $ 15.807      $ 99.000
+
+                                                                                                                     VÁLVULA COMPLETA
+MISC      RP9702     MANGO LARGO SARTEN 26CM EASYRELEASE      $ 226.050      $ 42.950      $ 269.000      RP4458      COLOR NEGRO RP        $ 74.790      $ 14.210      $ 89.000
+
+                                                                                                                     VALVULA DE OLLA A
+MISC      RP9701     MANGO LATERAL SRTN 30CM EASYRELEASE      $ 167.227      $ 31.773      $ 199.000      RP0021         PRESION            $ 83.193      $ 15.807      $ 99.000
+

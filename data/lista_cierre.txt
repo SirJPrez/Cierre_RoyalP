@@ -1,0 +1,17 @@
+Código | Producto | Precio Total | Anticipo Mín 5% | Saldo a Financiar | Cuota 12 meses | Cuota 18 meses | Cuota 27 meses | Notas
+★ SISTEMAS DE COCINA
+CO4606 | SC ESENCIAL 5PZ C/RECET & RSHINE | $6.499.000 | $324.950 | $6.174.050 | $590.239 | $418.601 | $308.703 | Entrada
+CO4616 | SC COMPLEMENT 5PZ C/RECET&RSHINE | $7.899.000 | $394.950 | $7.504.050 | $717.387 | $508.775 | $375.203 | 
+CO4626 | SC CLASICO 7PZ C/RECET & RSHINE | $9.899.000 | $494.950 | $9.404.050 | $899.027 | $637.595 | $470.203 | Clásico equilibrado
+CO4636 | SC ESPECIAL 8PZ C/RECET & RSHINE | $12.499.000 | $624.950 | $11.874.050 | $1.135.159 | $805.061 | $593.703 | Muy completo
+CO4646 | SC FAMILIAR 10PZ C/RECET & RSHINE | $14.499.000 | $724.950 | $13.774.050 | $1.316.799 | $933.881 | $688.703 | Familiar
+CO4656 | SC PROFESIONAL 15PZ C/RECET&RSHINE | $19.899.000 | $994.950 | $18.904.050 | $1.807.227 | $1.281.695 | $945.203 | SET ESTRELLA
+★ COMBOS DE 2 PIEZAS (Paellera 10" como ancla)
+COMBO | Paellera 10" + Plancha Sencilla | $5.249.000 | $262.450 | $4.986.550 | $476.714 | $338.088 | $249.328 | Asados + paella
+COMBO | Paellera 10" + Plancha Doble | $6.194.000 | $309.700 | $5.884.300 | $562.539 | $398.956 | $294.215 | Familias que asan
+COMBO | Paellera 10" + Parrilla Redonda 12" | $5.774.000 | $288.700 | $5.485.300 | $524.395 | $371.903 | $274.265 | Parrilla + paella
+COMBO | Paellera 10" + Sartén Gourmet 8" | $5.774.000 | $288.700 | $5.485.300 | $524.395 | $371.903 | $274.265 | Versátil
+COMBO | Paellera 10" + Sartén Gourmet 10" | $6.404.000 | $320.200 | $6.083.800 | $581.611 | $412.482 | $304.190 | Upsell sartén
+COMBO | Paellera 10" + Olla 4 cuartos c/tapa | $6.304.000 | $315.200 | $5.988.800 | $572.529 | $406.041 | $299.440 | Olla + paellera
+COMBO | Paellera 10" + Olla 6 cuartos s/tapa | $6.194.000 | $309.700 | $5.884.300 | $562.539 | $398.956 | $294.215 | Capacidad media
+COMBO | Paellera 10" + Olla 8 cuartos c/tapa | $7.244.000 | $362.200 | $6.881.800 | $657.900 | $466.586 | $344.090 | Familias grandes
